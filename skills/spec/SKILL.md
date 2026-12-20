@@ -3,11 +3,11 @@ name: spec
 description: Write or implement a spec, a change request for new or changed behaviour. Use when a feature or behaviour change is requested, or when asked to run a spec.
 ---
 ## Write
-- Location: code project → <code repo>/docs/specs/; non-code → <memory>/projects/<name>/specs/ (`<memory>` = the "Memory repo:" line of the global rules). Create the folder on first use.
-- File `NNN-kebab-title.md`:
+- Location: code project → <code repo>/specs/; non-code → <memory>/projects/<name>/specs/ (`<memory>` = the "Memory repo:" line of the global rules). Create the folder on first use.
+- File `NNN-kebab-title.md`, numbered in order (next free number, never renumbered):
   # SPEC-NNN: <title>
   Status: draft | ready | done
-  ## Why (1–3 lines)
+  ## Goals (1–4 bullets: what this achieves and why)
   ## Acceptance criteria (EARS, max 5)
   - When <trigger>, the system shall <response>.
   - If <condition>, then the system shall <response>.

@@ -53,7 +53,7 @@ Create `skills/<kebab-name>/SKILL.md` with `name` (= folder name) and `descripti
 | Skill | Use |
 |---|---|
 | memory | what, where, when and how to store knowledge in the code repo and the memory repo |
-| spec | write and run specs (EARS criteria, test-first) |
+| spec | write and run numbered specs with Goals (EARS criteria, test-first) |
 | adr | record a costly decision as `Chose X over Y because…` |
 | feedback | log a rating or correction to `feedback.md` |
 | commit-message | Conventional Commits from the staged diff |
@@ -82,8 +82,8 @@ Python scripts use the standard library only.
 ## Roadmap
 - ChangeGuard (change-impact analysis) as an MCP tool/skill.
 - V2: agent triggered by GitHub issues/PRs via GitHub Actions (GitHub MCP setup: `mcp/github.md`).
-- OpenClaw adapter once an always-on host exists.
-- LiteLLM once an own cloud exists.
+- Hermes Agent adapter (personal assistant) once the home cloud runs.
+- agentgateway as the single model and MCP gateway once the home cloud runs.
 
 ## License
 MIT
