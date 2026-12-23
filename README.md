@@ -63,6 +63,7 @@ Create `skills/<kebab-name>/SKILL.md` with `name` (= folder name) and `descripti
 | assistant | calendar, scheduling and message drafts, confirming before any write |
 | iot | boards, wiring, power and firmware with explicit assumptions |
 | school | coursework deliverables within the course's constraints |
+| dessin-anime-3d | Three.js camera journeys in a hand-painted 3D style (toon, ink lines, watercolor post-processing) |
 | quizz-maker | tricky revision quizzes with per-option explanations and replay-the-errors rounds |
 | slides-and-animation | recommends a slide format, then builds it: `threejs-slides` (3D web decks), `guizang-ppt-skill` (magazine / Swiss style, third party, AGPL-3.0), `cinematic-transitions` (custom transitions only) |
 
