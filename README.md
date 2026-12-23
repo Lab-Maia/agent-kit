@@ -63,6 +63,7 @@ Create `skills/<kebab-name>/SKILL.md` with `name` (= folder name) and `descripti
 | assistant | calendar, scheduling and message drafts, confirming before any write |
 | iot | boards, wiring, power and firmware with explicit assumptions |
 | school | coursework deliverables within the course's constraints |
+| dessin-anime-3d | Three.js camera journeys in a hand-painted 3D style (toon, ink lines, watercolor post-processing) |
 
 ## Scripts
 | Script | Does |
