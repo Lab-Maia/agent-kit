@@ -63,6 +63,7 @@ Create `skills/<kebab-name>/SKILL.md` with `name` (= folder name) and `descripti
 | assistant | calendar, scheduling and message drafts, confirming before any write |
 | iot | boards, wiring, power and firmware with explicit assumptions |
 | school | coursework deliverables within the course's constraints |
+| quizz-maker | tricky revision quizzes with per-option explanations and replay-the-errors rounds |
 
 ## Scripts
 | Script | Does |
