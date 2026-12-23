@@ -64,6 +64,8 @@ Create `skills/<kebab-name>/SKILL.md` with `name` (= folder name) and `descripti
 | iot | boards, wiring, power and firmware with explicit assumptions |
 | school | coursework deliverables within the course's constraints |
 | dessin-anime-3d | Three.js camera journeys in a hand-painted 3D style (toon, ink lines, watercolor post-processing) |
+| quizz-maker | tricky revision quizzes with per-option explanations and replay-the-errors rounds |
+| slides-and-animation | recommends a slide format, then builds it: `threejs-slides` (3D web decks), `guizang-ppt-skill` (magazine / Swiss style, third party, AGPL-3.0), `cinematic-transitions` (custom transitions only) |
 
 ## Scripts
 | Script | Does |
@@ -87,4 +89,4 @@ Python scripts use the standard library only.
 - agentgateway as the single model and MCP gateway once the home cloud runs.
 
 ## License
-MIT
+MIT, except third-party skills, which keep the license in their own folder (`slides-and-animation/guizang-ppt-skill` is AGPL-3.0).
